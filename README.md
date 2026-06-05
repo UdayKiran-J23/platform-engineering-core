@@ -66,6 +66,4 @@ staging_vpc_id     = vpc-00273394454f847e9
 prod_vpc_id        = vpc-0ef3a2a18c1dceead
 central_log_bucket = landing-zone-central-logs-1b85a433
 ```
-Uday Kiran Jalli — 
-GitHub = (https://github.com/UdayKiran-J23) 
-LinkedIn = (https://www.linkedin.com/in/uday-jalli/)
+Uday Kiran Jalli — [GitHub](https://github.com/UdayKiran-J23) · [LinkedIn](https://www.linkedin.com/in/uday-jalli/)
