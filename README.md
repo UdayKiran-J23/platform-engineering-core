@@ -37,6 +37,8 @@ Most teams manage Dev, Staging, and Prod as separate AWS accounts. This project 
 - GitHub
 
 ## Structure
+
+```
 ├── modules/
 │   ├── vpc/         VPC, subnets, IGW, route tables
 │   ├── iam/         roles, policies, instance profiles
@@ -45,21 +47,25 @@ Most teams manage Dev, Staging, and Prod as separate AWS accounts. This project 
 ├── variables.tf
 ├── outputs.tf
 └── providers.tf
+```
 
 ## Usage
 
+```bash
 terraform init
 terraform plan
 terraform apply
 terraform destroy
+```
 
 ## Outputs
 
+```
 dev_vpc_id         = vpc-0a50914e9ea87df61
 staging_vpc_id     = vpc-00273394454f847e9
 prod_vpc_id        = vpc-0ef3a2a18c1dceead
 central_log_bucket = landing-zone-central-logs-1b85a433
-
+```
 Uday Kiran Jalli — 
 GitHub = (https://github.com/UdayKiran-J23) 
 LinkedIn = (https://www.linkedin.com/in/uday-jalli/)
